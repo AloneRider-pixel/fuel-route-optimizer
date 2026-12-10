@@ -9,9 +9,8 @@ No API keys required. Respects Nominatim's usage policy (1 req/s, custom UA).
 """
 
 import math
-import time
 from dataclasses import dataclass
-from typing import List, Optional, Tuple
+from typing import List, Optional
 
 import requests
 

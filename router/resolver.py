@@ -26,7 +26,6 @@ import os
 import re
 import time
 
-from django.conf import settings
 
 VERIFY_RADIUS_MI = 15.0
 SAME_PLACE_MI = 0.5          # candidates closer than this are one place

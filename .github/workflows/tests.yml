@@ -19,5 +19,8 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
-      - name: Run tests
-        run: python manage.py test router
+      - name: Run tests and assert the count
+        run: |
+          set -o pipefail
+          python manage.py test router 2>&1 | tee /tmp/test-output.txt
+          python scripts/verify_test_count.py /tmp/test-output.txt

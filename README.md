@@ -167,7 +167,7 @@ router/                  # Django app
   data/exit_junctions.json                  # offline junction index (approximate mode)
   data/README.md                            # data provenance + how to extend coverage
   admin.py               # Admin registration
-  tests.py               # 53 tests, all external calls mocked (runs offline)
+  tests.py               # 55 tests, all external calls mocked (runs offline)
   migrations/
 fuel-prices-for-be-assessment.csv   # fuel price data (project root)
 manage.py
@@ -371,7 +371,7 @@ coordinates).
 python manage.py test router
 ```
 
-53 tests covering: the CSV loader and location join, state normalization,
+55 tests covering: the CSV loader and location join, state normalization,
 cumulative-mile math, planner behavior and physical tank invariants (never
 overfills, never runs dry, last stop buys only the final leg), identity
 binding (distinctive-token accept, generic-only reject, same-chain
